@@ -150,7 +150,7 @@ Renders the password reset request form.
 
 ---
 
-## 7. **POST `/password/email`**
+## 7. **POST `/forgot-password`**
 ### Purpose:
 Sends a password reset link to the user's registered email address.
 
@@ -176,7 +176,7 @@ Sends a password reset link to the user's registered email address.
 
 ---
 
-## 8. **GET `/password/reset/{token}`**
+## 8. **GET `/reset-password/{token}`**
 ### Purpose:
 Renders the password reset form where users can reset their password using the token received via email.
 
@@ -195,7 +195,7 @@ Renders the password reset form where users can reset their password using the t
 
 ---
 
-## 9. **POST `/password/reset`**
+## 9. **POST `/reset-password`**
 ### Purpose:
 Resets the user's password after validating the reset token.
 
@@ -229,7 +229,7 @@ Resets the user's password after validating the reset token.
 Renders the authenticated user’s dashboard page.
 
 ### Requirements:
-- The user must be authenticated.
+- The user must be authenticated and have permission ('can:view dashboard').
 
 ### Method:
 - **GET**
@@ -242,12 +242,12 @@ Renders the authenticated user’s dashboard page.
 
 ---
 
-## 11. **GET `/user/profile`**
+## 11. **GET `/profile`**
 ### Purpose:
 Renders the user's profile page where they can view and update their personal information.
 
 ### Requirements:
-- The user must be authenticated.
+- The user must be authenticated and have permission ('can:view dashboard').
 
 ### Method:
 - **GET**
